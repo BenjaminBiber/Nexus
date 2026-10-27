@@ -1,0 +1,42 @@
+# Abhängigkeiten
+node_modules/
+
+# Build-Ausgaben
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Test- und Laufzeit-Temp
+.tmp-tests/
+.vite/
+.vitest/
+*.log
+npm-debug.log*
+
+# Umgebungsvariablen und Geheimnisse
+.env
+.env.*
+!.env.example
+
+
+# Anpassungen des Devs (Workflow, Skills, Output-Styles), siehe README „Anpassen“
+/custom/
+
+# Spec-Kit-Spezifikationen
+/specs/
+/docs/
+
+# Graphify-Ausgabe
+graphify-out/
+
+# Editor und Betriebssystem
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office-Lock-Dateien
+~$*
