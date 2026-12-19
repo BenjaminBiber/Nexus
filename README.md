@@ -608,7 +608,7 @@ packages/web           React-Oberfläche (Vite)
 packages/plugin        Manifest, Hooks, Skills, Output-Styles, Doku-Regeln und Build des Plugins
 contract/              Vertragstests (API, SSE, CLI, Hooks) mit Golden-Dateien
 scripts/               Entwicklungsstart, Benchmarks, Release
-docs/                  ADRs, Specs und Pläne (docs/superpowers), Design-Notizen
+docs/                  Design-Notizen (Desktop-Paketierung)
 GLOSSARY.md            Begriffe
 ```
 
